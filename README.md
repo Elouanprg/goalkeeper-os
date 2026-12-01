@@ -1,6 +1,6 @@
 # Goalkeeper OS — Elouan
 
-Application de suivi sportif pour gardien de but, déployable sur GitHub Pages. Version autonome sans base de données externe.
+Application de suivi sportif pour gardien de but, hébergée sur GitHub Pages. Le planning et le suivi sont conservés sur l’appareil.
 
 ## Utiliser
 
@@ -16,7 +16,9 @@ Jours de football : mardi et jeudi ; match dimanche. Alternance de 8h30 à 17h ;
 
 ## Notifications
 
-GitHub Pages ne prend pas en charge l'envoi des Web Push en arrière-plan sans serveur. Utiliser l'export des rappels au format .ics pour le calendrier du téléphone. Les notifications de test dans l'application ne signifient pas que les notifications automatiques hors ligne sont activées.
+Les rappels Web Push sont programmés à 17 h 45 (heure de Paris) les lundis, mercredis, vendredis et samedis. Sur iPhone, ouvre Goalkeeper OS depuis l’écran d’accueil, puis choisis **Activer les rappels** dans les réglages et termine le jumelage sur la page privée. Le service d’envoi mémorise uniquement l’abonnement Web Push de l’appareil.
+
+L’export .ics reste disponible dans les réglages et comprend une alerte 30 minutes avant les activités exportées.
 
 ## Confidentialité
 
