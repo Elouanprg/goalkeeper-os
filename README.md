@@ -16,7 +16,7 @@ Jours de football : mardi et jeudi ; match dimanche. Alternance de 8h30 à 17h ;
 
 ## Notifications
 
-Les rappels Web Push sont programmés à 17 h 45 (heure de Paris) les lundis, mercredis, vendredis et samedis. Sur iPhone, ouvre Goalkeeper OS depuis l’écran d’accueil, puis choisis **Activer les rappels** dans les réglages et termine le jumelage sur la page privée. Le service d’envoi mémorise uniquement l’abonnement Web Push de l’appareil.
+Les rappels Web Push sont programmés à 18 h 40 (heure de Paris) les lundis, mercredis, vendredis et samedis. Sur iPhone, ouvre Goalkeeper OS depuis l’écran d’accueil, puis choisis **Activer les rappels** dans les réglages et termine le jumelage sur la page privée. Le service d’envoi mémorise uniquement l’abonnement Web Push de l’appareil.
 
 L’export .ics reste disponible dans les réglages et comprend une alerte 30 minutes avant les activités exportées.
 

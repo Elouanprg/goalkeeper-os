@@ -1,4 +1,4 @@
-const CACHE = 'goalkeeper-os-release-2026-12-01';
+const CACHE = 'goalkeeper-os-release-2026-12-01-v2';
 const PUSH_STATUS_CACHE = 'goalkeeper-os-push-status';
 const FILES = ['./', './index.html', './manifest.webmanifest', './assets/icon.svg'];
 const scope = new URL(self.registration.scope);
